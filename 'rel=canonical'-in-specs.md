@@ -1,0 +1,2 @@
+We are going to make that link a requirement in the specs starting from @@YYYYMMDD@@. Dom already pushed that change to respec and bikeshed so by default, if you are using one of these tools, there's nothing to do.
+For the specs published before that date, we will add that link via a HTTP header. 
