@@ -6,8 +6,7 @@ level n
 - `/TR/shortname/latest/`: the latest version of the highest level.
 - `/TR/shortname/rec/`: points to the highest level being a REC (not obsoleted nor rescinded). If there's no match:
      - return 200 (OK) if the REC exists or obsoleted
-     - return 410 (Gone) if the REC is rescinded
-     - return 404 if no REC
+     - return 404, if the REC is rescinded or doesn't exist
 - `/TR/shortname/highest/`: points to the first document in the following list:
      - the highest level being a REC if not obsoleted or rescinded
      - the highest level being a Note if not retired
