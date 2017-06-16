@@ -16,6 +16,8 @@ level n
      - the retired Note
 - `/TR/shortname/`: the WG decides whether it should point to the `latest` or `highest` versions.
 
+Those algorithms are ignoring deprecated drafts (ie drafts that got a new dated version).
+
 This should give enough flexibility to the WGs while normalizing a few links in the TR space.
 
 In terms of redirects, we would have a proxy for `/TR/shortname/`, `/TR/shortname/shortname-n/`, `/TR/shortname/latest/` and `/TR/shortname/highest`.
