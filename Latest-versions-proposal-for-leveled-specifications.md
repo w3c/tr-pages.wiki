@@ -9,7 +9,7 @@ level n
      - return 410 (Gone) if the REC is rescinded
      - return 404 if no REC
 - `/TR/shortname/highest/`: points to the first document in the following list:
-     - the highest level being a REC if not obsoleted or rescinded
+     - the highest level being a REC
      - the highest level being a Note (no discontinued document)
      - the highest level being a PR
      - the highest level being a CR
