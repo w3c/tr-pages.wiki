@@ -14,7 +14,7 @@ level n
      - the highest level being a PR
      - the highest level being a CR
      - the lowest level being a WD
-- `/TR/shortname/`: the WG decides whether it should point to the `latest`, `stable` or `highest` versions.
+- `/TR/shortname/`: the WG decides whether it should point to the `latest` or `highest` versions.
 
 This should give enough flexibility to the WGs while normalizing a few links in the TR space.
 
