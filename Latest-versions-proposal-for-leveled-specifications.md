@@ -23,7 +23,7 @@ This should give enough flexibility to the WGs while normalizing a few links in 
 In terms of redirects, we would have a proxy for `/TR/shortname/`, `/TR/shortname/shortname-n/`, `/TR/shortname/latest/` and `/TR/shortname/highest`.
 Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft.
 
-![List of redirects](https://w3c.github.io/tr-pages/redirect.svg)
+![List of redirects](https://w3c.github.io/tr-pages/rediret.svg)
 
 Reference:
 - https://w3c.github.io/tr-links/versioning/
