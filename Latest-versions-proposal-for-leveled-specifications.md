@@ -3,7 +3,7 @@ In general, people showed their interest with the following proposal:
 - `/TR/shortname-n/` still points to the latest published version of the
 level n
 - `/TR/shortname/all`: cover page with list of the different versions
-- `/TR/shortname/latest/`: the latest version of the highest level.
+- `/TR/shortname/latest/`: the latest version of the highest level not obsoleted/rescinded/retired
 - `/TR/shortname/rec/`: points to the highest level being a REC (not obsoleted nor rescinded). If there's no match:
      - return 200 (OK) if the REC exists or obsoleted
      - return 404, if the REC is rescinded or doesn't exist
