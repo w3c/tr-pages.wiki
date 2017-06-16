@@ -9,11 +9,12 @@ level n
      - return 410 (Gone) if the REC is rescinded
      - return 404 if no REC
 - `/TR/shortname/highest/`: points to the first document in the following list:
-     - the highest level being a REC
+     - the highest level being a REC if not obsoleted or rescinded
      - the highest level being a Note (no discontinued document)
      - the highest level being a PR
      - the highest level being a CR
      - the lowest level being a WD
+     - the obsoleted REC or the rescinded REC
 - `/TR/shortname/`: the WG decides whether it should point to the `latest` or `highest` versions.
 
 This should give enough flexibility to the WGs while normalizing a few links in the TR space.
