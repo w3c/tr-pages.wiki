@@ -5,6 +5,7 @@ level n
 - `/TR/shortname/all`: cover page with list of the different versions
 - `/TR/shortname/latest/`:
      - the latest version of the highest level not obsoleted/rescinded/retired
+     - the obsoleted/rescinded/retired document
 - `/TR/shortname/highest/`: points to the first document in the following list:
      - the highest level being a REC if not obsoleted or rescinded
      - the highest level being a Note if not retired
