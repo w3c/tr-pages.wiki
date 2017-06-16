@@ -16,3 +16,6 @@ level n
 This should give enough flexibility for the WGs while normalizing a few links in the TR space.
 
 ![List of redirects](https://w3c.github.io/tr-pages/redirect.svg)
+
+Reference:
+- https://w3c.github.io/tr-links/versioning/
