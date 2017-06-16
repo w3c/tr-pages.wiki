@@ -4,16 +4,21 @@ In general, people showed their interest with the following proposal:
 level n
 - `/TR/shortname/all`: cover page with list of the different versions
 - `/TR/shortname/latest/`: the latest version of the highest level.
-- `/TR/shortname/stable/`: points to the highest level being a REC. If there's no REC, it returns a 404 until one is published
+- `/TR/shortname/stable/`: points to the highest level being a REC (not obsoleted nor rescinded). If there's no match:
+     - return 410 (Gone) if the REC is obsoleted
+     - return 404 if no REC or rescinded REC
 - `/TR/shortname/highest/`: points to the first document in the following list:
      - the highest level being a REC
      - the highest level being a Note (no discontinued document)
      - the highest level being a PR
      - the highest level being a CR
      - the lowest level being a WD
-- `/TR/shortname/`: the WG decides whether it should point to the latest or stable version.
+- `/TR/shortname/`: the WG decides whether it should point to the `latest`, `stable` or `highest` versions.
 
 This should give enough flexibility to the WGs while normalizing a few links in the TR space.
+
+In terms of redirects, we would have a proxy for `/TR/shortname/`, `/TR/shortname/shortname-n/`, `/TR/shortname/latest/`, `/TR/shortname/stable/` and `/TR/shortname/highest`.
+Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft.
 
 ![List of redirects](https://w3c.github.io/tr-pages/redirect.svg)
 
