@@ -3,3 +3,5 @@ When someone reads a specification in /TR, he has no way to know whether the doc
 Mockups:
 - https://w3c.github.io/tr-pages/outdatedspecsmockup/html4/
 - https://w3c.github.io/tr-pages/outdatedspecsmockup/html-aria/
+
+![Deprecation workflow](https://w3c.github.io/tr-pages/deprecation.svg)
