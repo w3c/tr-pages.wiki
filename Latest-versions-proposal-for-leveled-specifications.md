@@ -12,7 +12,7 @@ level n
      - the lowest level being a WD
      - the obsoleted REC or the rescinded REC
      - the retired Note
-- `/TR/shortname/`: the WG decides whether it should point to the `upcoming` or `upcoming` versions.
+- `/TR/shortname/`: the WG decides whether it should point to the `upcoming` or `latest` versions.
 
 Those algorithms are ignoring deprecated drafts (ie drafts that got a new dated version).
 
