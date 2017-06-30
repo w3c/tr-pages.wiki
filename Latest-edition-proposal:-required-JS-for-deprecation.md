@@ -4,6 +4,6 @@ Mockups:
 - https://w3c.github.io/tr-pages/outdatedspecsmockup/html4/
 - https://w3c.github.io/tr-pages/outdatedspecsmockup/html-aria/
 
-![Deprecation workflow](https://w3c.github.io/tr-pages/deprecation.svg)
+See the [deprecation workflow](https://w3c.github.io/tr-pages/deprecation.svg).
 
-_Note_: We may need an exception system to skip the deprecation note in some situations.
+_Note_: We will have an exception system to skip the deprecation note in some situations.
