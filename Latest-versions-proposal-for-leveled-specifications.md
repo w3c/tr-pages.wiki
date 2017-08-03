@@ -23,7 +23,7 @@ Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft.
 
 [List of redirects](https://rawgit.com/w3c/tr-pages/master/redirect.svg)
 
-Example with the CSP specifications:
+## Example with the CSP specifications
 
 CSP1 is a Working Group Note. CSP2 is a Recommendation. CSP3 is a Working Draft. This would imply the following latest version links:
 * /TR/CSP/upcoming/ points to /TR/CSP3
