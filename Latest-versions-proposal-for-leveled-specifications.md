@@ -1,7 +1,7 @@
 In general, people showed their interest with the following proposal:
 - `/TR/shortname/ed/`: editor's draft (outside the /TR space) associated with the document returned by /TR/shortname/
-- `/TR/shortname-n/` still points to the latest published version of the
-level n
+- `/TR/shortname-N/` still points to the latest published version of the
+level N. `/TR/shortnameN/` may be used instead.
 - `/TR/shortname/all`: cover page with list of the different versions
 - `/TR/shortname/upcoming/`:
      - the latest version of the highest level not obsoleted/rescinded/retired
@@ -22,6 +22,14 @@ In terms of redirects, we would have a proxy for `/TR/shortname/`, `/TR/shortnam
 Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft.
 
 [List of redirects](https://rawgit.com/w3c/tr-pages/master/redirect.svg)
+
+Example with the CSP specifications:
+
+CSP1 is a Working Group Note. CSP2 is a Recommendation. CSP3 is a Working Draft. This would imply the following latest version links:
+* /TR/CSP/upcoming/ points to /TR/CSP3
+* /TR/CSP/latest/ points to /TR/CSP2
+* /TR/CSP/ points to /TR/CSP/upcoming (following the choice of the Working Group)
+* /TR/CSP/ed/ redirects to the CSP3 editor's draft, ie https://w3c.github.io/webappsec-csp/
 
 Reference:
 - https://w3c.github.io/tr-links/versioning/
