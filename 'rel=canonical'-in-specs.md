@@ -1,4 +1,5 @@
-That link is going to be a requirement for each TR documents published after YYYYMMDD:
+That link is going to be a requirement for each TR documents published on or after 1 Oct 2017:
+
 ```
 <link rel="canonical" href="https://www.w3.org/TR/@@shortname@@/">
 ```
