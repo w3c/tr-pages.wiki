@@ -24,9 +24,9 @@ Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft. See
 ## Example with the CSP specifications
 
 CSP1 is a Working Group Note. CSP2 is a Recommendation. CSP3 is a Working Draft. This would imply the following latest version links:
-* /TR/CSP/upcoming/ points to /TR/CSP3
-* /TR/CSP/latest/ points to /TR/CSP2
-* /TR/CSP/ points to /TR/CSP/upcoming (following the choice of the Working Group)
+* /TR/CSP/upcoming/ returns the same document as /TR/CSP3
+* /TR/CSP/latest/ returns the same document as /TR/CSP2
+* /TR/CSP/ returns the same document as /TR/CSP/upcoming (following the choice of the Working Group)
 * /TR/CSP/ed/ redirects to the CSP3 editor's draft, ie https://w3c.github.io/webappsec-csp/
 
 Reference:
