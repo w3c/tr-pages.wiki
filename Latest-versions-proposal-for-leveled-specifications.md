@@ -2,7 +2,7 @@ We are implementing the following:
 - `/TR/shortname/ed/`: editor's draft (outside the /TR space) associated with the document returned by /TR/shortname/
 - `/TR/shortname-N/` still points to the latest published version of the
 level N. `/TR/shortnameN/` may be used instead.
-- `/TR/shortname/all`: cover page with list of the different versions
+- `/TR/shortname/all`: generated cover page with list of the different versions
 - `/TR/shortname/upcoming/`:
      - the latest version of the highest level not obsoleted/rescinded/retired
      - the obsoleted/rescinded/retired document
