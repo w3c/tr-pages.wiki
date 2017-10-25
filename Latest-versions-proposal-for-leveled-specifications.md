@@ -14,7 +14,7 @@ level N. `/TR/shortnameN/` may be used instead.
      - the retired Note
 - `/TR/shortname/`: this is the canonical version of the document, the one referenced by search engines (see [rel=canonical'-in-specs](https://github.com/w3c/tr-pages/wiki/'rel=canonical'-in-specs)). The WG decides whether it should point to the `upcoming` or `latest` versions.
 
-Those algorithms are ignoring deprecated drafts (ie drafts that got a new dated version).
+Those algorithms are ignoring outdated drafts (ie drafts that got a new dated version).
 
 This should give enough flexibility to the WGs while normalizing a few links in the TR space.
 
