@@ -12,7 +12,7 @@ level N. `/TR/shortnameN/` may be used instead.
      - the lowest level being a WD
      - the obsoleted REC or the rescinded REC
      - the retired Note
-- `/TR/shortname/`: this is the canonical version of the document, the one referenced by search engines (see [rel=canonical'-in-specs](https://github.com/w3c/tr-pages/wiki/'rel=canonical'-in-specs)). The WG decides whether it should point to the `upcoming` or `latest` versions.
+- `/TR/shortname/`: The WG decides whether it should point to the `upcoming` or `latest` versions.
 
 Those algorithms are ignoring outdated drafts (ie drafts that got a new dated version).
 
