@@ -21,6 +21,12 @@ This should give enough flexibility to the WGs while normalizing a few links in 
 In terms of redirects, we would have a proxy for `/TR/shortname/`, `/TR/shortname/shortname-n/`, `/TR/shortname/upcoming/` and `/TR/shortname/latest/`.
 Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft. See also [List of redirects](https://rawgit.com/w3c/tr-pages/master/redirect.svg)
 
+## Exceptions
+
+For legacy reasons, some shortlinks need to point to a specific REC instead of the highest level REC. Although that's possible, we expect this to happen to only a very small set of specifications. Here's the current specifications in that case:
+* xml-names
+* xpath
+
 ## Example with the CSP specifications
 
 CSP1 is a Working Group Note. CSP2 is a Recommendation. CSP3 is a Working Draft. This would imply the following latest version links:
