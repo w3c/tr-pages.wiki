@@ -1,5 +1,5 @@
 We are implementing the following:
-- `/TR/shortname/ed/`: editor's draft (outside the /TR space) associated with the document returned by /TR/shortname/
+- `/TR/shortname/ed/`: editor's draft (outside the /TR space) associated with the document returned by /TR/shortname/upcoming/
 - `/TR/shortname-N/` still points to the latest published version of the
 level N. `/TR/shortnameN/` may be used instead.
 - `/TR/shortname/all`: generated cover page with list of the different versions
