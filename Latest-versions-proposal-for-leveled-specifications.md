@@ -1,4 +1,6 @@
-For latest on versioning, see [versioning proposal](https://rawgit.com/w3c/tr-design/versioning/versions-proposal.html).
+### For latest on versioning, see [versioning proposal](https://rawgit.com/w3c/tr-design/versioning/versions-proposal.html).
+
+### Prior work
 
 We are implementing the following:
 - `/TR/shortname/ed/`: editor's draft (outside the /TR space) associated with the document returned by /TR/shortname/upcoming/
