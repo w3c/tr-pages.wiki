@@ -1,3 +1,5 @@
+For latest on versioning, see [versioing proposal](https://rawgit.com/w3c/tr-design/versioning/versions-proposal.html).
+
 We are implementing the following:
 - `/TR/shortname/ed/`: editor's draft (outside the /TR space) associated with the document returned by /TR/shortname/upcoming/
 - `/TR/shortname-N/` still points to the latest published version of the
@@ -12,7 +14,6 @@ level N. `/TR/shortnameN/` may be used instead.
      - the lowest level being a WD
      - the obsoleted REC or the rescinded REC
      - the retired Note
-- **PROPOSED** `/TR/shortname/rec/`: points to the latest published REC of the highest level. If none exists, it returns a 404. If one used to exist, it returns 410 (eg if it has been rescinded).
 - `/TR/shortname/`: The WG decides whether it should point to the `upcoming` or `latest` versions.
 
 Those algorithms are ignoring outdated drafts (ie drafts that got a new dated version).
@@ -38,3 +39,6 @@ CSP1 is a Working Group Note. CSP2 is a Recommendation. CSP3 is a Working Draft.
 
 Reference:
 - https://w3c.github.io/tr-links/versioning/
+
+Ideas that were abandoned:
+- **ABANDONED** `/TR/shortname/rec/`: points to the latest published REC of the highest level. If none exists, it returns a 404. If one used to exist, it returns 410 (eg if it has been rescinded).
