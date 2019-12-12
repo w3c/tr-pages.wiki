@@ -1,4 +1,4 @@
-### For latest on versioning, see [versioning proposal](https://rawgit.com/w3c/tr-design/versioning/versions-proposal.html).
+### For latest on versioning, see [Version Management in W3C Technical Reports](https://www.w3.org/2005/05/tr-versions).
 
 ### Prior work
 
