@@ -23,7 +23,7 @@ Those algorithms are ignoring outdated drafts (ie drafts that got a new dated ve
 This should give enough flexibility to the WGs while normalizing a few links in the TR space.
 
 In terms of redirects, we would have a proxy for `/TR/shortname/`, `/TR/shortname-n/`, `/TR/shortname/upcoming/` and `/TR/shortname/latest/`.
-Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft. See also [List of redirects](https://rawgit.com/w3c/tr-pages/master/redirect.svg)
+Only `/TR/shortname/ed/` will actually redirect (307) to the editor's draft. See also [List of redirects](https://w3c.github.io/tr-pages/redirect.svg)
 
 ## Exceptions
 
